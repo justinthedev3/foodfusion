@@ -1,0 +1,8 @@
+php_includes/config.php
+php_error.log
+*.log
+*.zip
+.env
+vendor/
+.DS_Store
+Thumbs.db
