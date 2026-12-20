@@ -1,6 +1,6 @@
 # FoodFusion
 
-FoodFusion is a full-stack culinary web platform dedicated to promoting home cooking, recipe sharing, and culinary creativity. Built with **PHP, MySQL, HTML, CSS, and JavaScript**, it gives food enthusiasts a central hub to explore global recipes, contribute to a community cookbook, join upcoming cooking events, and access downloadable culinary and renewable energy kitchen resources.
+FoodFusion is a full-stack culinary web platform dedicated to promoting home cooking, recipe sharing, and culinary creativity. Built with **PHP, MySQL, HTML, CSS, and JavaScript**, it gives food enthusiasts a central hub to explore global recipes, contribute to a community cookbook, join upcoming cooking events, and access downloadable culinary and renewable energy kitchen resources
 
 > **Live Demo:** _(http://foodfusion.mywebcommunity.org/)_
 
