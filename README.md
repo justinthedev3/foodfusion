@@ -58,7 +58,7 @@ foodfusion/
 ├── about.php
 ├── recipes.php
 ├── recipe_single.php
-├── community.php / community.html
+├── community.php
 ├── community_post_single.php
 ├── submit_recipe.php / submit_recipe.html
 ├── submit_tip.php / submit_tip.html
