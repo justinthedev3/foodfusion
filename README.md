@@ -62,7 +62,7 @@ foodfusion/
 ├── community_post_single.php
 ├── submit_recipe.php
 ├── submit_tip.php
-├── events.php / events.html
+├── events.php
 ├── event_detail.php
 ├── culinary_resources.php / culinary_resources.html
 ├── educational_resources.php / educational_resources.html
