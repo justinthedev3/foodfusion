@@ -107,7 +107,6 @@ foodfusion/
     ├── toggle_recipe_favorite.php
     └── contact_process.php
 ```
-
 ---
 
 ## Local Installation (XAMPP)
@@ -130,7 +129,6 @@ foodfusion/
    - Ensure `assets/uploads/` (and its subfolders) are writable by your web server.
 6. **Run the app:**
    - Visit `http://localhost/foodfusion/` in your browser.
-
 ---
 
 ## Security Features
