@@ -114,7 +114,7 @@ foodfusion/
 1. **Clone the repository** into your XAMPP `htdocs` folder:
    ```bash
    cd C:/xampp/htdocs
-   git clone https://github.com/YOUR_USERNAME/foodfusion.git
+   git clone https://github.com/justinthedev3/foodfusion.git
    ```
 2. **Start Apache and MySQL** in the XAMPP Control Panel.
 3. **Import the database:**
