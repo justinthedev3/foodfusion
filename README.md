@@ -56,7 +56,7 @@ FoodFusion is a full-stack culinary web platform dedicated to promoting home coo
 foodfusion/
 ├── index.php
 ├── about.php
-├── recipes.php / recipes.html
+├── recipes.php
 ├── recipe_single.php
 ├── community.php / community.html
 ├── community_post_single.php
