@@ -67,7 +67,7 @@ foodfusion/
 ├── culinary_resources.php
 ├── educational_resources.php
 ├── contact.php
-├── profile.php / profile.h
+├── profile.php / profile.
 ├── customize_profile.html
 ├── style.css
 ├── script.js
